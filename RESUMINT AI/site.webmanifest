@@ -1,0 +1,16 @@
+{
+  "name": "RESUMINT AI",
+  "short_name": "RESUMINT AI",
+  "description": "Less Noise. More Impact. AI-Powered Resume Refinement & Professionalization Platform.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F7FA",
+  "theme_color": "#14243A",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

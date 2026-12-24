@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RESUMINT AI — Less Noise. More Impact.</title>
+  <meta name="description" content="AI-powered resume refinement and professionalization platform. Remove noise, improve clarity, compare edits side-by-side, and export polished corporate resumes." />
+  <meta property="og:title" content="RESUMINT AI — Less Noise. More Impact." />
+  <meta property="og:description" content="Upload an existing resume to remove repetition, strengthen professional wording, and export polished A4 resumes." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#14243A" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <!-- Honest Mode Bar -->
+  <div class="status-bar">
+    <span class="dot" aria-hidden="true"></span>
+    <strong>GitHub Pages / Standalone Mode active:</strong> Runs 100% in your browser with zero setup. Want Gemini AI refinement, Auth &amp; Supabase storage? <a href="#setup">Run Full-Stack Mode</a>.
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="RESUMINT AI Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+            <path d="M5 4h9l5 5v11H5V4z" />
+            <path d="M14 4v5h5" />
+            <path d="M8.5 13h7" />
+            <path d="M8.5 16.5h4.5" stroke="#60A5FA" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">RESUMINT <span>AI</span></span>
+          <span class="brand-tagline">Less Noise. More Impact.</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#workspace">Interactive Workspace</a>
+        <a href="#features">Features</a>
+        <a href="#templates">Templates</a>
+        <a href="#setup">Setup &amp; GitHub</a>
+        <a class="btn btn-primary btn-sm" href="#workspace">Launch Workspace</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#workspace">Interactive Workspace</a>
+      <a href="#features">Features</a>
+      <a href="#templates">Templates</a>
+      <a href="#setup">Setup &amp; GitHub</a>
+      <div class="mobile-actions">
+        <a class="btn btn-primary btn-sm" style="flex:1;" href="#workspace">Launch Workspace</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">Less Noise. More Impact.</div>
+          <h1>Your Experience Deserves a Better Presentation.</h1>
+          <p class="hero-lead">
+            Refine your existing resume with structured editorial analysis. Remove unnecessary content, improve professional language, and present your qualifications with clarity — zero fabricated facts.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#workspace">
+              Open Resume Workspace
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-outline btn-lg" href="#setup">Setup Guide &amp; GitHub</a>
+          </div>
+          <div class="hero-checks">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Zero fabricated facts
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              3 Corporate A4 Templates
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              PDF, Word &amp; Text Export
+            </span>
+          </div>
+        </div>
+
+        <!-- Realistic Transformation Visual -->
+        <div class="transform-card" aria-label="Before and after resume example">
+          <div class="transform-header">
+            <span>Original Resume</span>
+            <span style="color:var(--accent);">→ Analysis</span>
+            <span style="color:var(--success);">→ Refined Resume</span>
+          </div>
+          <div class="transform-panels">
+            <div class="doc-mini">
+              <div>
+                <div class="doc-mini-top">
+                  <strong style="font-size:11px; color:var(--text-secondary);">DRAFT_v2.pdf</strong>
+                  <span class="badge badge-error" style="font-size:9px; padding:1px 5px;">BEFORE</span>
+                </div>
+                <div class="doc-snippet-warn">
+                  Responsible for working on the backend APIs and also helped the team with database queries and fixing bugs every day.
+                </div>
+                <div class="doc-snippet-del">
+                  Worked on backend API endpoints and bug fixing.
+                </div>
+                <p style="font-size:10px; color:var(--text-muted);">
+                  Skills: Python, SQL, Git, Python, teamwork, hard worker, MS Word...
+                </p>
+              </div>
+              <div class="doc-mini-meta">
+                <span>Verbose · Duplicate · Mixed skills</span>
+              </div>
+            </div>
+
+            <div class="doc-mini doc-mini-refined">
+              <div>
+                <div class="doc-mini-top">
+                  <div>
+                    <strong style="font-size:12px; color:var(--navy-900); display:block;">A. SHARMA</strong>
+                    <span style="font-size:9.5px; color:var(--text-secondary);">Backend Software Developer</span>
+                  </div>
+                  <span class="badge badge-success" style="font-size:9px; padding:1px 5px;">REFINED</span>
+                </div>
+                <div style="font-size:9px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--navy-900); margin-bottom:4px;">
+                  Work Experience
+                </div>
+                <ul style="margin:0; padding-left:15px; font-size:11px; line-height:1.45; color:var(--text-primary);">
+                  <li>Developed and maintained backend APIs, optimized database queries, and resolved production defects.</li>
+                  <li>Collaborated with engineering teammates to sustain reliable daily service operations.</li>
+                </ul>
+                <div style="font-size:9px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--navy-900); margin:10px 0 3px;">
+                  Technical Skills
+                </div>
+                <p style="font-size:10.5px;">
+                  <strong>Languages:</strong> Python, SQL &nbsp;|&nbsp; <strong>Tools:</strong> Git
+                </p>
+              </div>
+              <div class="doc-mini-meta" style="color:var(--success); font-weight:600;">
+                <span>Concise · Deduplicated</span>
+                <span>A4 Ready</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pipeline-strip">
+            <div><strong>Repetition Flagged</strong><span>Duplicate entries merged</span></div>
+            <div><strong>Language Edited</strong><span>Clear corporate tone</span></div>
+            <div><strong>Facts Preserved</strong><span>No invented claims</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <p class="eyebrow">Structured Workflow</p>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-desc">Designed around improving your existing document — not starting from a blank template.</p>
+        <div class="grid-4">
+          <div class="card">
+            <span class="step-num">STEP 01</span>
+            <h3 style="margin-top:8px;">Upload or Paste</h3>
+            <p>Load an existing resume file or paste your text directly. In Full-Stack Mode, PDFs are validated and extracted securely with private storage.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">STEP 02</span>
+            <h3 style="margin-top:8px;">Analyse</h3>
+            <p>Evaluate word count, duplicate bullets, repeated skills, weak/informal phrasing, standard headings, and optional target job description keywords.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">STEP 03</span>
+            <h3 style="margin-top:8px;">Refine &amp; Compare</h3>
+            <p>Review every suggested improvement side-by-side. Accept changes, edit manually, or restore original wording while keeping every fact accurate.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">STEP 04</span>
+            <h3 style="margin-top:8px;">Export</h3>
+            <p>Choose from 3 corporate A4 templates and export directly as Print/PDF, editable Word (.doc/.docx), plain text, or JSON backup.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Workspace -->
+    <section id="workspace" class="section section-white">
+      <div class="container">
+        <div style="display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+          <div>
+            <p class="eyebrow">Live Browser Operating Workspace</p>
+            <h2 class="section-title">Operate RESUMINT AI Right Here</h2>
+            <p class="section-desc">Works offline, on <code>file://</code>, and on GitHub Pages. All edits stay privately in your browser.</p>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-reset-workspace">Reset Workspace</button>
+        </div>
+
+        <div class="workspace-shell">
+          <div class="workspace-topbar">
+            <div style="display:flex; align-items:center; gap:10px;">
+              <strong style="font-size:14px;">RESUMINT Workspace</strong>
+              <span class="badge" style="background:rgba(255,255,255,0.12); color:#fff; border-color:rgba(255,255,255,0.2);">Local Browser Mode</span>
+            </div>
+            <div style="font-size:12px; color:rgba(255,255,255,0.75);">
+              Auto-saved in local browser storage · Zero server uploads
+            </div>
+          </div>
+
+          <div class="workspace-tabs" role="tablist">
+            <button type="button" class="tab-btn active" data-tab="upload" role="tab">1. Upload / Paste</button>
+            <button type="button" class="tab-btn" data-tab="analysis" role="tab">2. Analysis Report</button>
+            <button type="button" class="tab-btn" data-tab="compare" role="tab">3. Compare Changes</button>
+            <button type="button" class="tab-btn" data-tab="preview" role="tab">4. Preview &amp; Export</button>
+          </div>
+
+          <div class="workspace-body">
+            <!-- TAB 1: UPLOAD -->
+            <div class="tab-panel active" id="panel-upload">
+              <div id="upload-notice"></div>
+
+              <div class="dropzone" id="upload-dropzone">
+                <input type="file" id="resume-file-input" class="sr-only" accept=".pdf,.txt,.md,.json" />
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#356AE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto;">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="17 8 12 3 7 8" />
+                  <line x1="12" y1="3" x2="12" y2="15" />
+                </svg>
+                <strong>Click to select a file or drag &amp; drop here</strong>
+                <span>Supports <code>.pdf</code> (automatic text extraction), <code>.txt</code>, <code>.md</code>, or <code>.json</code> backup (max 10 MB)</span>
+              </div>
+
+              <div style="margin:14px 0 18px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+                <span style="font-size:13px; color:var(--text-secondary);">Or paste your existing resume text directly below:</span>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-load-sample">Load Sample Resume</button>
+              </div>
+
+              <div class="field">
+                <label for="raw-resume-input">Resume Text</label>
+                <textarea id="raw-resume-input" rows="9" placeholder="Paste your existing resume content here (Name, Contact, Summary, Work Experience, Projects, Skills, Education)..."></textarea>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="target-role-input">Target Job Role (Optional)</label>
+                  <select id="target-role-input">
+                    <option value="Software Developer">Software Developer</option>
+                    <option value="Data Analyst">Data Analyst</option>
+                    <option value="Machine Learning Engineer">Machine Learning Engineer</option>
+                    <option value="Frontend Developer">Frontend Developer</option>
+                    <option value="Backend Developer">Backend Developer</option>
+                    <option value="Business Analyst">Business Analyst</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="target-company-input">Target Company (Optional)</label>
+                  <input type="text" id="target-company-input" placeholder="e.g. Acme Corp" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="target-jd-input">Target Job Description (Optional — for keyword overlap check)</label>
+                <textarea id="target-jd-input" rows="3" style="min-height:80px;" placeholder="Paste job description text to check which relevant keywords already appear in your resume..."></textarea>
+              </div>
+
+              <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
+                <button type="button" class="btn btn-primary" id="btn-run-analysis">
+                  Run Local Analysis
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+                <button type="button" class="btn btn-outline" onclick="document.querySelector('[data-tab=preview]').click();">Skip to Live A4 Editor</button>
+              </div>
+            </div>
+
+            <!-- TAB 2: ANALYSIS -->
+            <div class="tab-panel" id="panel-analysis">
+              <div id="analysis-content"></div>
+            </div>
+
+            <!-- TAB 3: COMPARE -->
+            <div class="tab-panel" id="panel-compare">
+              <div id="compare-content"></div>
+            </div>
+
+            <!-- TAB 4: PREVIEW & EXPORT -->
+            <div class="tab-panel" id="panel-preview">
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-bottom:18px; padding-bottom:16px; border-bottom:1px solid var(--border);">
+                <div>
+                  <div class="template-selector" style="margin-bottom:0;">
+                    <button type="button" class="tpl-btn active" data-template="corporate-professional">01 Corporate Professional</button>
+                    <button type="button" class="tpl-btn" data-template="ats-classic">02 ATS Classic</button>
+                    <button type="button" class="tpl-btn" data-template="modern-executive">03 Modern Executive</button>
+                  </div>
+                </div>
+                <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px;">
+                  <label style="font-size:12px; font-weight:600; color:var(--text-secondary); display:inline-flex; align-items:center; gap:6px;">
+                    Accent
+                    <input type="color" id="accent-color-picker" value="#14243a" style="width:28px; height:28px; border:1px solid var(--border); border-radius:4px; cursor:pointer; background:#fff; padding:1px;" />
+                  </label>
+                  <button type="button" class="btn btn-primary btn-sm" id="btn-export-pdf">Print / Save PDF</button>
+                  <button type="button" class="btn btn-outline btn-sm" id="btn-export-doc">Download Word (.doc)</button>
+                  <button type="button" class="btn btn-outline btn-sm" id="btn-export-txt">Export .txt</button>
+                  <button type="button" class="btn btn-ghost btn-sm" id="btn-export-json">JSON Backup</button>
+                </div>
+              </div>
+
+              <div class="preview-grid">
+                <div class="editor-sidebar">
+                  <h4 style="font-size:14px; margin-bottom:12px;">Edit Resume Content</h4>
+                  <div class="field"><label for="ed-name">Full Name</label><input id="ed-name" type="text" /></div>
+                  <div class="field"><label for="ed-headline">Professional Headline</label><input id="ed-headline" type="text" /></div>
+                  <div class="form-row">
+                    <div class="field"><label for="ed-email">Email</label><input id="ed-email" type="text" /></div>
+                    <div class="field"><label for="ed-phone">Phone</label><input id="ed-phone" type="text" /></div>
+                  </div>
+                  <div class="form-row">
+                    <div class="field"><label for="ed-location">Location</label><input id="ed-location" type="text" /></div>
+                    <div class="field"><label for="ed-github">GitHub / Link</label><input id="ed-github" type="text" /></div>
+                  </div>
+                  <div class="field"><label for="ed-summary">Professional Summary</label><textarea id="ed-summary" style="min-height:80px;"></textarea></div>
+                  <div class="field"><label for="ed-experience">Experience (blank line between roles, "- " for bullets)</label><textarea id="ed-experience" style="min-height:130px;"></textarea></div>
+                  <div class="field"><label for="ed-projects">Projects (blank line between projects)</label><textarea id="ed-projects" style="min-height:90px;"></textarea></div>
+                  <div class="field"><label for="ed-skills">Skills (one "Category: item1, item2" per line)</label><textarea id="ed-skills" style="min-height:70px;"></textarea></div>
+                  <div class="field"><label for="ed-education">Education</label><textarea id="ed-education" style="min-height:70px;"></textarea></div>
+                </div>
+
+                <div class="preview-stage" id="resume-preview-stage" aria-label="Live A4 resume preview"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <p class="eyebrow">Editorial Capabilities</p>
+        <h2 class="section-title">Built Like a Senior Resume Editor</h2>
+        <p class="section-desc">Every stage focuses on clarity, accuracy, hierarchy, and company-ready document quality.</p>
+        <div class="grid-4">
+          <div class="card card-soft">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </div>
+            <h3>Intelligent Analysis</h3>
+            <p>Evaluates clarity, relevance, section placement, word count, and content density against corporate standards.</p>
+          </div>
+          <div class="card card-soft">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </div>
+            <h3>Repetition Detection</h3>
+            <p>Flags duplicate bullet points, repeated skills, overlapping descriptions, and redundant phrasing.</p>
+          </div>
+          <div class="card card-soft">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+            </div>
+            <h3>Language Refinement</h3>
+            <p>Replaces informal or passive phrasing with crisp, action-oriented language while preserving original facts.</p>
+          </div>
+          <div class="card card-soft">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>ATS-Friendly Layout</h3>
+            <p>Clean single-column hierarchy, standard headings, and selectable text without cluttered graphics.</p>
+          </div>
+          <div class="card card-soft">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3>Skills Organization</h3>
+            <p>Deduplicates and groups technical skills and tools into coherent, scannable categories.</p>
+          </div>
+          <div class="card card-soft">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg>
+            </div>
+            <h3>Before &amp; After Diff</h3>
+            <p>Inspect every single edit side-by-side with full control to accept changes or restore original text.</p>
+          </div>
+          <div class="card card-soft">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <h3>Document Export</h3>
+            <p>Export clean A4 documents to PDF and editable Word format — plus true server-side <code>pdf-lib</code>/<code>docx</code> in Full-Stack Mode.</p>
+          </div>
+          <div class="card card-soft">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Privacy First</h3>
+            <p>Local Browser Mode keeps data inside your device. Full-Stack Mode enforces Supabase RLS and user-scoped storage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Templates -->
+    <section id="templates" class="section section-white">
+      <div class="container">
+        <p class="eyebrow">Corporate Formats</p>
+        <h2 class="section-title">Three Production-Ready Templates</h2>
+        <p class="section-desc">Switch templates anytime without retyping a single line.</p>
+        <div class="grid-3">
+          <div class="card">
+            <span class="step-num">TEMPLATE 01</span>
+            <h3 style="margin-top:8px;">Corporate Professional</h3>
+            <p>Refined sans-serif typography, crisp dividers, and balanced whitespace designed for enterprise and engineering applications.</p>
+            <div style="margin-top:14px;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="document.querySelector('[data-template=corporate-professional]').click(); document.querySelector('[data-tab=preview]').click(); document.getElementById('workspace').scrollIntoView();">Preview Template</button>
+            </div>
+          </div>
+          <div class="card">
+            <span class="step-num">TEMPLATE 02</span>
+            <h3 style="margin-top:8px;">ATS Classic</h3>
+            <p>Strict single-column serif layout using conventional headings and plain formatting to support straightforward text parsing.</p>
+            <div style="margin-top:14px;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="document.querySelector('[data-template=ats-classic]').click(); document.querySelector('[data-tab=preview]').click(); document.getElementById('workspace').scrollIntoView();">Preview Template</button>
+            </div>
+          </div>
+          <div class="card">
+            <span class="step-num">TEMPLATE 03</span>
+            <h3 style="margin-top:8px;">Modern Executive</h3>
+            <p>Elevated navy header banner, refined spacing, and restrained accent styling built for senior and leadership profiles.</p>
+            <div style="margin-top:14px;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="document.querySelector('[data-template=modern-executive]').click(); document.querySelector('[data-tab=preview]').click(); document.getElementById('workspace').scrollIntoView();">Preview Template</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Integrity -->
+    <section class="section">
+      <div class="container">
+        <div class="integrity-box">
+          <div>
+            <p class="eyebrow eyebrow-success">Editorial Integrity</p>
+            <h2 class="section-title">Professional Presentation. Authentic Information.</h2>
+            <p style="margin-top:12px; font-size:15px; color:var(--text-secondary); line-height:1.65;">
+              RESUMINT AI improves how your experience is presented without changing the facts behind it. It never invents job titles, metrics, skills, or credentials — and ambiguous details are flagged for your direct review.
+            </p>
+          </div>
+          <div style="display:grid; gap:10px;">
+            <div class="check-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>Never fabricates experience, metrics, or skills</span>
+            </div>
+            <div class="check-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>Preserves original meaning and employment timelines</span>
+            </div>
+            <div class="check-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>Full edit and restore control before every export</span>
+            </div>
+            <div class="check-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>Open-source, GitHub Actions CI &amp; Pages ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Setup & Operations (GitHub-Oriented) -->
+    <section id="setup" class="section section-white">
+      <div class="container">
+        <p class="eyebrow">Operations &amp; GitHub Deployment</p>
+        <h2 class="section-title">Two Ways to Run RESUMINT AI</h2>
+        <p class="section-desc">Use the static GitHub Pages interface instantly, or run the full-stack Next.js + Supabase + Gemini platform locally or on Vercel.</p>
+
+        <div class="grid-2" style="margin-top:28px;">
+          <div class="card">
+            <span class="badge badge-success">Mode 01 · Instant</span>
+            <h3 style="margin-top:10px;">GitHub Pages (Static <code>index.html</code>)</h3>
+            <p>Zero backend, zero API keys. Push this repository to GitHub and enable <strong>Settings → Pages → Source: GitHub Actions</strong>. The included <code>.github/workflows/pages.yml</code> deploys this site automatically.</p>
+            <div class="code-block">
+              <button type="button" class="copy-btn">Copy</button>
+              <code>git add .
+git commit -m "Initial RESUMINT AI site"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/resumint-ai.git
+git push -u origin main</code>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="badge badge-info">Mode 02 · Full-Stack AI</span>
+            <h3 style="margin-top:10px;">Next.js + Supabase + Gemini AI</h3>
+            <p>Enables user accounts, private PDF storage, server-side <code>unpdf</code> extraction, Gemini AI analysis &amp; refinement, and native <code>pdf-lib</code> / <code>docx</code> export.</p>
+            <div class="code-block">
+              <button type="button" class="copy-btn">Copy</button>
+              <code>npm install
+cp .env.example .env.local
+# Add Supabase + GEMINI_API_KEY in .env.local
+# Run supabase/schema.sql in Supabase SQL Editor
+npm run dev</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section section-dark">
+      <div class="container cta-box">
+        <p class="eyebrow eyebrow-light">Upload. Refine. Impress.</p>
+        <h2>Make Every Line of Your Resume Count.</h2>
+        <p>Start immediately in Local Browser Mode or deploy the full-stack Next.js platform directly from GitHub.</p>
+        <div class="cta-actions">
+          <a class="btn btn-accent btn-lg" href="#workspace">Launch Workspace</a>
+          <a class="btn btn-outline btn-lg" style="background:transparent; color:#fff; border-color:rgba(255,255,255,0.3);" href="./DEPLOYMENT.md">Read Deployment Guide</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+              <path d="M5 4h9l5 5v11H5V4z" />
+              <path d="M14 4v5h5" />
+              <path d="M8.5 13h7" />
+              <path d="M8.5 16.5h4.5" stroke="#60A5FA" stroke-width="2.2" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">RESUMINT <span>AI</span></span>
+            <span class="brand-tagline">Less Noise. More Impact.</span>
+          </span>
+        </a>
+        <div class="footer-copy">&copy; <span id="footer-year">2026</span> RESUMINT AI. MIT Licensed.</div>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#workspace">Workspace</a>
+        <a href="#setup">Setup</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dedicated Print Target for crisp A4 PDF export -->
+  <div id="print-target" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./assets/vendor/pdf.worker.min.js"></script>
+  <script src="./assets/vendor/pdf.min.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
